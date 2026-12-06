@@ -1,6 +1,44 @@
+* UDAR week
+Do these TODOs in order. Mark a day DONE with C-c C-t. SQL is the first timer. The second timer starts when that one ends. If SQL uses the whole slot, move the second timer to the next day.
+The UDAR BI Developer posting asks for SQL, SSIS, and SSRS. These TODOs are the SQL coding round. SSIS, SSRS, lecture 2, and CLRS wait until the Thursday TODO is DONE.
+Sunday starts at 9:00 with the SQL TODO. The 5 hour block starts when that TODO is DONE.
+** TODO <2026-12-06 Sun> SQLBolt 1 and 2, then the short (40 min)
+1. [[https://sqlbolt.com/lesson/1][SQLBolt lesson 1]] and [[https://sqlbolt.com/lesson/2][lesson 2]]. SELECT and WHERE.
+2. Watch the [[https://www.youtube.com/shorts/El4DhjI9J3U][NeetCode short]] and write one sentence. The slow way is checking every pair.
+** TODO <2026-12-06 Sun> Outlier or Handshake (5 hours)
+Pick one before the timer starts. Stop at 5 hours.
+1. [[https://outlier.ai/][Outlier]] or [[https://app.joinhandshake.com/][Handshake]].
+** TODO <2026-12-07 Mon> SQLBolt 6 and 7, then the prompt (50 min)
+1. [[https://sqlbolt.com/lesson/6][SQLBolt lesson 6]] and [[https://sqlbolt.com/lesson/7][lesson 7]]. Inner join and outer join.
+2. Write one sentence. Extra rows mean one person matched many gifts.
+3. Read [[https://leetcode.com/problems/contains-duplicate/][Contains Duplicate]] out loud. In [[file:../practice/python/contains_duplicate.py][contains_duplicate.py]], comment the input and the yes/no answer.
+** TODO <2026-12-08 Tue> GROUP BY, then the nested loop (60 min)
+1. [[https://sqlbolt.com/lesson/select_queries_with_aggregates][SQLBolt lesson 10]] and [[https://sqlbolt.com/lesson/select_queries_with_aggregates_pt_2][lesson 11]]. GROUP BY and HAVING.
+2. In [[file:../practice/python/contains_duplicate.py][contains_duplicate.py]], write only the nested loop.
+3. One sentence in [[file:log.org][log.org]]. The slow way is O(n²).
+** TODO <2026-12-09 Wed> Rank Scores, then two examples (55 min)
+1. [[https://leetcode.com/problems/rank-scores/][Rank Scores]] for 40 minutes. Say once how RANK differs from DENSE_RANK.
+2. Run the Python function on [1, 2, 3, 3] and [1, 2, 3, 4]. Expect true, then false.
+** TODO <2026-12-10 Thu> Three gift queries, then lecture 1 (45 min)
+Paste this into a terminal. =sqlite3= is already on the Mac. Answer the three questions out loud, 25 minutes.
+#+begin_src sql
+sqlite3
+CREATE TABLE people (name TEXT);
+CREATE TABLE gifts (donor TEXT, amount INTEGER, gift_date TEXT);
+INSERT INTO people VALUES ('Ava'), ('Ben'), ('Chen'), ('Dia');
+INSERT INTO gifts VALUES
+  ('Ava', 500, '2025-01-10'),
+  ('Ava', 1500, '2025-06-01'),
+  ('Ben', 200, '2025-03-03'),
+  ('Chen', 1000, '2024-12-01');
+#+end_src
+1. 2025 totals over 1000. One row.
+2. People with no 2025 gift. Two names. A date filter in WHERE drops the people you need, so the year filter has to live on the join.
+3. Latest gift per donor. One row per donor who has any gift.
+4. Watch the first 20 minutes of [[https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-1-algorithms-and-computation/][Lecture 1]] and stop. Notes are in [[file:6.006-spring-2020/week-01/lectures/lecture-1-introduction.pdf][lecture 1 PDF]].
 * BCTCI
 Beyond Cracking the Coding Interview. This replaces Cracking the Coding Interview.
-Do this heading's TODO only. The list under it waits.
+After the UDAR week TODOs are DONE, do this heading's TODO only. The list under it waits.
 ** TODO skim book/Sneak Peak BCTCI - Sliding Windows & Binary Search pp 168-169 (15 min)
 1. 29.1 Search in Sorted Array (60-90 min). Code: =practice/binary_search/p29_01_search_in_sorted_array.py=.
 2. Write the company list in [[file:../notes/companies.org][companies.org]] (30-45 min).
@@ -39,7 +77,7 @@ Interview replays. Watch only the clip for the section you just reached.
 
 After Contains Duplicate, Valid Anagram, and Two Sum, the daily session is the [[https://start.interviewing.io/showcase/hJ717oe4XhaB][Python graph showcase]], 25 minutes. Write one sentence about what the candidate said before they coded.
 * 6.006
-Do this heading's TODO only. When it is empty, open [[file:STUDY_PLAN.md][STUDY_PLAN.md]].
+After the UDAR week TODOs are DONE, do this heading's TODO only. When it is empty, open [[file:STUDY_PLAN.md][STUDY_PLAN.md]].
 ** TODO C++ revival (45 min)
 Compile and run =cpp/DSA-Project=. Read =Append=, =Insert=, and =BinarySearchLoop= in =cpp/DSA-Project/ds/array.h=.
 1. [[https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-1-algorithms-and-computation/][L1 Algorithms and computation]]. Notes: [[file:6.006-spring-2020/week-01/lectures/lecture-1-introduction.pdf][lecture 1 PDF]]. CLRS chapters 1 and 3.
@@ -48,9 +86,9 @@ Compile and run =cpp/DSA-Project=. Read =Append=, =Insert=, and =BinarySearchLoo
 4. [[https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-4-hashing/][L4 Hashing]]. Notes: [[file:6.006-spring-2020/week-02/lectures/lecture-4-hashing.pdf][lecture 4 PDF]]. CLRS chapter 11.
 5. NeetCode: two pointers, sliding window, binary search. Drill after L4.
 ** Day
-Weekdays run until 11:00. Tuesday and Thursday continue to 1:00. Saturday is study only and ends at 11:00. Sunday is off.
+Weekdays run until 11:00. Tuesday and Thursday continue to 1:00. Saturday is study only and ends at 11:00. Sunday is off after Thursday's UDAR TODO is DONE.
 
-1. 9:00 to 12:30. Focused. Open TODAY.md and do that task first. Then do the TODO under * 6.006. Watch a lecture at 1.5×. About 50 minutes. Then read the CLRS sections named for that lecture in [[file:STUDY_PLAN.md][STUDY_PLAN.md]]. About 25 minutes. In [[file:log.org][log.org]], write four lines: pattern, when, time, space. Code that structure once from memory in Python.
+1. 9:00 to 12:30. Focused. Until the Thursday UDAR TODO is DONE, do that day's UDAR TODO and stop. After that, open TODAY.md and do that task first. Then do the TODO under * 6.006. Watch a lecture at 1.5×. About 50 minutes. Then read the CLRS sections named for that lecture in [[file:STUDY_PLAN.md][STUDY_PLAN.md]]. About 25 minutes. In [[file:log.org][log.org]], write four lines: pattern, when, time, space. Code that structure once from memory in Python.
 2. 1:00 to 2:00. Exercise or yoga. Eat first if you have not eaten.
 3. 2:00 to 3:30. Jobs. Do the named task first. Stop at 3:30.
 4. 3:30 to 6:30. Focused. Two NeetCode mediums in Python. First untimed. Second capped at 30 minutes. Then one course problem, or stop at 45 minutes and read that week's solutions PDF. Capture d. One sentence: what you would try first next time.
@@ -60,9 +98,8 @@ Weekdays run until 11:00. Tuesday and Thursday continue to 1:00. Saturday is stu
 Saturday is 10:00 to 12:30, exercise 1:00 to 2:00, practice 2:00 to 6:00, then the lighter evening 7:30 to 11:00.
 On an interview morning, do one 20-minute Python easy and skip the new lecture.
 The week's C++ block replaces the course problem on a day with no interview.
-Monday, November 23 ends the morning at 10:30 for an 11:00 appointment.
-Thursday, November 26 and Friday, November 27 stay empty.
-Later weeks live in the plan: trees and heaps, graphs, dynamic programming, then two timed sets a week.
+This week is the UDAR week heading, Sunday December 6 through Thursday December 10. Sunday starts at 9:00.
+Schedule the next week only after this one is done.
 Leave a calendar file out of the repo until you ask for one.
 * Files
 Capture is C-c c or SPC a o c. Key p is a post-mortem. Key d is the 6.006 day log. Key o is outreach.
