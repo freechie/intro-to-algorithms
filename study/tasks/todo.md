@@ -1,5 +1,13 @@
 # DSA tasks
 
+## Active Interview Tracks (Junior SWE + BI Developer)
+
+- [ ] **BI / SQL (20m/day):** Timed SQL drills in `ipeds-bi-practice` (LEFT JOINs, NULLs, CTEs, window functions).
+- [ ] **Python DSA (40m/day):** Timed NeetCode + *Beyond Cracking the Coding Interview* (30m clock + 10m review).
+- [ ] **Debug / OSS (30m/day):** Finish `lemon24/reader#201` (Python + SQLite + `pytest`).
+- [ ] **System Design / LLD + STAR (45m/day):** Junior System Design (API + DB schema), Python LLD, and behavioral stories.
+- [ ] **Mocks (Weekly):** 45m timed mock on `interviewing.io` free tier + 15m review.
+
 ## Done
 
 - [x] `udemy-s4-1` Array operations

@@ -31,18 +31,14 @@ The same steps are in the [DSA-Project readme](../cpp/DSA-Project/README.md).
 
 ## Each study day
 
-Weekdays run until 11:00. Tuesday and Thursday continue to 1:00. Saturday ends at 11:00. Sunday is off. The 9:00 block and the 3:30 block are the focused ones. The evening is lighter.
+The active schedule starts at **10:00 AM** (synced to `weekly-prep-schedule.ics` and [STUDY.org](STUDY.org)).
 
-1. 9:00 to 12:30. Open [TODAY.md](../TODAY.md) and do that task first. Watch the lecture at 1.5x. About 50 minutes. Then read the CLRS sections named for that lecture. About 25 minutes. Write four lines. Name the pattern, when it applies, the time, and the space. Code that structure once from memory in Python.
-2. 1:00 to 2:00. Exercise or yoga. Eat first if you have not eaten.
-3. 2:00 to 3:30. Jobs. The named task first. Stop at 3:30.
-4. 3:30 to 6:30. Solve 2 mediums from the NeetCode section for that day, in Python. Leave the first one untimed. Cap the second at 30 minutes. Then do the one course problem named for that day, or stop at 45 minutes and read the solutions PDF in that week's `problem-sets/` folder. Log one sentence. Say what you would try first next time.
-5. 7:30 to 11:00. Rewrite the morning pattern from memory. One problem you already started. Update the company notes if a follow-up is due. One sentence about tomorrow.
-6. 11:00 to 1:00 on Tuesday and Thursday. Stay with the one problem that is still open. No new lecture and no new applications.
+1. **Mon/Wed/Thu/Fri:** 10:00 AM–1:00 PM Work (3h) → 1:00–2:30 PM Exercise (1h pull-ups + yoga) & lunch → 2:30–4:30 PM Work (2h) → **4:45–6:15 PM Timed Live Prep (90m: 20m SQL in `ipeds-bi-practice`, 40m Python DSA via NeetCode/BCTCI, 30m Debug/OSS)** → **6:30–7:15 PM Evening (45m: Mon/Wed/Fri System Design + STAR story; Thu Python LLD + mistake log)**.
+2. **Tuesday (Chiro/PT):** 10:00–11:45 AM Work (~2h) → 12:00–2:00 PM Chiropractor & PT → 2:00–5:00 PM Work (3h) → 5:00–5:30 PM Light yoga/pull-ups → **5:45–7:15 PM Timed Live Prep (90m)** → 7:15–7:35 PM Mistake log.
+3. **Saturday (60m):** 45-minute timed mock interview on `interviewing.io` free tier (DSA or SQL) + 15-minute review.
+4. **Sunday (30m):** Redo 2 missed problems + pick next week's 1 DSA pattern, 1 SQL topic, and optional MIT 6.006 / Abdul Bari C++ (`DSA-Project`) supplement.
 
-Do the week's C++ block on one day with no interview, in place of the course problem.
-
-On an interview day, do one 20-minute Python easy in the morning. Do not start a new lecture.
+On an interview day, do one 20-minute Python easy/medium warm-up and skip new lectures.
 
 ## Week 1, arrays, sorting, and hashing, about 16 hours
 
