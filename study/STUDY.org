@@ -1,32 +1,38 @@
 * Today's 4 (Active TODOs)
 Only keep 3-4 concrete TODOs here so =SPC a o t= stays clean. Mark DONE with =C-c C-t=, then pull the next item from the 2-Week Queue below.
 Time blocks (Work 5h, Exercise 1h, Tue Chiro/PT 12-2 PM) live in your calendar (.ics).
-** TODO SQL (20m): ipeds-bi-practice — 1 LEFT JOIN / NULL prompt
-   15m timer + 5m review, out loud. Run =make practice= in =ipeds-bi-practice=.
-** TODO Python DSA (40m): Group Anagrams (30m clock + 10m review)
+** TODO Python DSA (45m): Group Anagrams (30m clock + 15m review)
    Narrate brute force -> optimal -> edge cases out loud. Log misses in [[file:log.org][log.org]].
-** TODO Debug / OSS (30m): Finish lemon24/reader#201 (Python + SQLite + pytest)
-   [[https://github.com/lemon24/reader/issues/201][Issue #201]] in =~/Sites/reader=. Strict 30m cap (do not eat into SQL or DSA). Stop after this 1 PR.
+** TODO Live Debug / OSS (20m): Finish lemon24/reader#201 (Python + SQLite + pytest)
+   [[https://github.com/lemon24/reader/issues/201][Issue #201]] in =~/Sites/reader=. Strict 20m cap (do not eat into DSA or Apps). Switch back to generic debug drills once merged.
+** TODO Applications & Outreach (25m): 2-3 targeted Junior SWE apps or outreach
+   Log targets in [[file:../notes/companies.org][companies.org]].
 ** TODO Evening (45m): System Design (URL shortener) + 1 STAR story
    30m API + DB schema sketch, 15m 1 STAR story (conflict/mistake/trade-off).
 
-* 2-Week Drill Queue [0/9]
+* 2-Week Drill Queue [0/10]
 Check off with =C-c C-c=. Pull 1 item at a time into =* Today's 4=.
 - [ ] Week 1 DSA (Python, NeetCode/BCTCI): Hash maps, two pointers, sliding window, stacks
-- [ ] Week 1 SQL (ipeds-bi-practice): LEFT JOINs, GROUP BY/HAVING, NULL traps, deduplication
-- [ ] Week 1 Debug / OSS: Finish lemon24/reader#201 (Python + SQLite + pytest)
-- [ ] Week 1 Theory / C++: MIT 6.006 L1-L4 + Abdul Bari C++ supplement (=cpp/DSA-Project=)
-- [ ] Week 1 Mock: 1 timed mock on interviewing.io free tier (45m) + review (15m)
+- [ ] Week 1 Live Debug / OSS: Finish lemon24/reader#201 (Python + SQLite + pytest)
+- [ ] Week 1 System Design / LLD: URL shortener + 1 Python LLD class module
+- [ ] Week 1 Mock: 1 timed Python DSA mock on interviewing.io free tier (45m) + review (15m)
+- [ ] Week 1 Theory (MIT 6.006): 2 lectures on Sat/Sun matching next week's Python pattern
 - [ ] Week 2 DSA (Python, NeetCode/BCTCI): Binary search, BFS/DFS, heaps
-- [ ] Week 2 SQL (ipeds-bi-practice): Multi-step CTEs, ROW_NUMBER/RANK/LAG, self-joins
-- [ ] Week 2 Debug: Small API endpoint or data validator + pytest tests
-- [ ] Week 2 Mock: 1 timed mock on interviewing.io free tier (45m) + review (15m)
+- [ ] Week 2 Live Debug: Small API endpoint or data validator + pytest tests
+- [ ] Week 2 System Design / LLD: Rate limiter + 1 Python LLD class module
+- [ ] Week 2 Mock: 1 timed Python DSA mock on interviewing.io free tier (45m) + review (15m)
+- [ ] Week 2 Theory (MIT 6.006): 2 lectures on Sat/Sun matching next week's Python pattern
 
 * Weekly Rhythm (Reference — synced to .ics)
-- Mon/Wed/Thu/Fri (10:00 AM - 7:15 PM): 3h Work -> 1.5h Exercise & Lunch -> 2h Work -> 90m Timed Live Prep -> 45m Design/STAR (Thu: LLD + Mistake Log).
-- Tue (10:00 AM - 7:35 PM): ~2h Work -> 12:00-2:00 PM Chiro & PT -> 3h Work -> 30m Light Exercise -> 90m Timed Live Prep -> 20m Mistake Log.
-- Sat (60m): 45m timed mock interview (interviewing.io free tier: DSA or SQL) + 15m review.
-- Sun (30m): Redo 2 misses + pick next week's 1 DSA pattern, 1 SQL topic, & optional MIT 6.006 / Abdul Bari C++ supplement.
+- Mon/Wed/Thu/Fri (10:00 AM - 7:15 PM): 3h Work -> 1.5h Exercise & Lunch -> 2h Work -> 90m Timed SWE Prep -> 45m Design/STAR (Thu: LLD + Mistake Log).
+- Tue (10:00 AM - 7:35 PM): ~2h Work -> 12:00-2:00 PM Chiro & PT -> 3h Work -> 30m Light Exercise -> 90m Timed SWE Prep -> 20m Mistake Log.
+- Sat (2h): 45m timed Python DSA mock interview (interviewing.io free tier) + 15m review, then 60m MIT 6.006 Lecture 1.
+- Sun (1.5h): 30m redo 2 missed DSA problems + pick next week's 1 DSA pattern, then 60m MIT 6.006 Lecture 2.
+
+* Backburner (Paused until employed or interview scheduled)
+Keep these paused so they don't compete with daily Junior SWE prep:
+- BI / SQL (=ipeds-bi-practice=)
+- Abdul Bari C++ (=cpp/DSA-Project=)
 
 * BCTCI
 Beyond Cracking the Coding Interview. Use for timed Python patterns, replays, and behavioral stories.

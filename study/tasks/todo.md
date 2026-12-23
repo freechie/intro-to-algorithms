@@ -1,12 +1,13 @@
 # DSA tasks
 
-## Active Interview Tracks (Junior SWE + BI Developer)
+## Active Interview Track (Junior SWE — 30-Day Sprint)
 
-- [ ] **BI / SQL (20m/day):** Timed SQL drills in `ipeds-bi-practice` (LEFT JOINs, NULLs, CTEs, window functions).
-- [ ] **Python DSA (40m/day):** Timed NeetCode + *Beyond Cracking the Coding Interview* (30m clock + 10m review).
-- [ ] **Debug / OSS (30m/day):** Finish `lemon24/reader#201` (Python + SQLite + `pytest`).
+- [ ] **Python DSA (45m/day):** Timed NeetCode + *Beyond Cracking the Coding Interview* (30m clock + 15m review).
+- [ ] **Live Debug / OSS (20m/day):** Finish `lemon24/reader#201` (Python + SQLite + `pytest`, strict 20m cap); then switch to timed Python debugging drills.
+- [ ] **Applications & Outreach (25m/day):** 2–3 targeted Junior SWE applications or recruiter/engineer outreach.
 - [ ] **System Design / LLD + STAR (45m/day):** Junior System Design (API + DB schema), Python LLD, and behavioral stories.
-- [ ] **Mocks (Weekly):** 45m timed mock on `interviewing.io` free tier + 15m review.
+- [ ] **Mocks (Weekly):** 45m timed Python DSA mock on `interviewing.io` free tier + 15m review.
+- [ ] **MIT 6.006 Refresher (2 lectures/week, Sat/Sun):** 60m each, paired with next week's Python DSA pattern.
 
 ## Done
 
@@ -30,6 +31,7 @@
 
 ## Parked
 
+- [ ] `BI / SQL` (`ipeds-bi-practice`). On backburner while focusing on Junior SWE.
 - [ ] `udemy-s6-1` Matrix representations. Lower triangular is done. Diagonal, upper, and symmetric wait until interviews are steady.
 
 ## Backlog
